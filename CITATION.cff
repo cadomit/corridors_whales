@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Se usar este painel, cite assim. Rascunho em validação: confira a versão."
+title: "Corredores azuis de grandes cetáceos no Atlântico Sul e Oceano Austral (rascunho)"
+type: software
+authors:
+  - name: "Laboratório de Ecologia e Conservação (LEC), Universidade Federal do Paraná (UFPR)"
+repository-code: "https://github.com/cadomit/corridors_whales"
+url: "https://cadomit.github.io/corridors_whales/"
+license: CC0-1.0
+version: "rascunho-13f"
+date-released: "2026-11-30"
+keywords: [cetaceans, migratory corridors, South Atlantic, Southern Ocean, IWC, CMS, CCAMLR, BBNJ]
