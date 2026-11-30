@@ -1,5 +1,4 @@
 # corridors_whales
-
 A synthesis to contribute to discussions on the migratory routes of large cetaceans.
 *Síntese para contribuir com as discussões sobre rotas migratórias de grandes cetáceos.*
 
